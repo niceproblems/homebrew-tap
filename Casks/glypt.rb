@@ -1,10 +1,10 @@
 cask "glypt" do
-  version "2.4.12"
-  sha256 "068a3eaff071b8905fff4bee213a75a3560034937e05ac3511bce84bcb748d87"
+  version "2.4.13"
+  sha256 "7aba7c6d86180cd33852a776c05b3d33b62725ad1944cefd9a6918cf574af309"
 
   url "https://dl.glypt.app/mac/Glypt-#{version}.dmg"
   name "Glypt"
-  desc "Browser where people and their agents work on a live site together"
+  desc "Browser you share with people (and agents)"
   homepage "https://glypt.app/"
 
   livecheck do
