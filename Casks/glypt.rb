@@ -1,6 +1,6 @@
 cask "glypt" do
-  version "2.4.25"
-  sha256 "84b7bcda3770b0b252336e38e586a87eaa35e4f3f518b9d8b3dda634f39b84db"
+  version "2.4.26"
+  sha256 "0043362440f213fc1968ae9fcee45533d51b6cb1e0148479787cc2b257f3ab0d"
 
   url "https://dl.glypt.app/mac/Glypt-#{version}.dmg"
   name "Glypt"
